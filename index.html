@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dia da Mulher - Homenagem</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Barra de Progresso do Story (tipo Instagram) -->
+    <div class="story-progress-container" id="storyProgressContainer"></div>
+
+    <!-- Controles de Navegação à Esquerda -->
+    <button class="nav-action-btn nav-prev-btn" id="prevSectionBtn" title="Seção anterior">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="19 21 5 12 19 3 19 21"></polygon>
+            <line x1="5" y1="3" x2="5" y2="21"></line>
+        </svg>
+    </button>
+
+    <!-- Botão de Pause (Canto Superior Direito) -->
+    <button class="nav-action-btn pause-btn" id="pausePlayBtn" title="Pausar/Retomar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M6 4h4v16H6z"></path>
+            <path d="M14 4h4v16h-4z"></path>
+        </svg>
+    </button>
+
+    <!-- Botão de Skip (Próxima Seção) - Centro Direito -->
+    <button class="nav-action-btn skip-action-btn" id="skipActionBtn" title="Próxima seção">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            <line x1="19" y1="3" x2="19" y2="21"></line>
+        </svg>
+    </button>
+
+    <!-- Botão de Reinício (Canto Inferior Direito) -->
+    <button class="nav-action-btn restart-btn" id="restartBtn" title="Voltar ao início">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2-8.83"></path>
+        </svg>
+    </button>
+
+    <!-- Seção 0: Boas-vindas -->
+    <section class="hero-section welcome-section">
+        <div class="welcome-container">
+            <img src="card1.png" alt="Card Boas-vindas" class="welcome-card">
+        </div>
+    </section>
+
+    <!-- Seção 1: Player (Topo) -->
+    <section class="hero-section player-section">
+        <div class="background-blur"></div>
+
+        <div class="player">
+            <!-- Header do player -->
+            <div class="player-header">
+                <button class="btn-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+                <span class="player-title">Eu te amo</span>
+                <button class="btn-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="1"></circle>
+                        <circle cx="19" cy="12" r="1"></circle>
+                        <circle cx="5" cy="12" r="1"></circle>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Capa do álbum -->
+            <div class="album-cover">
+                <div class="cover-image">
+                    <div class="cover-gradient"></div>
+                    <div class="cover-text">
+                        <span class="day">8</span>
+                        <span class="month">Março</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info da música -->
+            <div class="song-info">
+                <h2 class="song-title">Ana Carolina</h2>
+                <p class="song-artist">Para a mulher mais importante da minha vida</p>
+            </div>
+
+            <!-- Ações -->
+            <div class="player-actions">
+                <button class="action-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </button>
+                <button class="action-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="18" cy="5" r="3"></circle>
+                        <path d="M21 16v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="9" r="4"></circle>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Barra de progresso -->
+            <div class="progress-section">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                    <div class="progress-dot"></div>
+                </div>
+                <div class="time-display">
+                    <span class="time-current">2:34</span>
+                    <span class="time-total">5:48</span>
+                </div>
+            </div>
+
+            <!-- Controles de reprodução -->
+            <div class="player-controls">
+                <button class="control-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="19 20 2 20 10.9 12.46 19 20"></polygon>
+                        <polygon points="3 5 15 5 9 11 3 5"></polygon>
+                    </svg>
+                </button>
+
+                <button class="control-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M6 4h4v16H6z"></path>
+                    </svg>
+                </button>
+
+                <button class="control-btn play-btn">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                </button>
+
+                <button class="control-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 4h-4v16h4z"></path>
+                    </svg>
+                </button>
+
+                <button class="control-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5 4 21 4 15 11 21 20 5 20 11 13 5 4"></polygon>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Volume -->
+            <div class="volume-section">
+                <button class="volume-icon-btn" id="volumeIcon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                    </svg>
+                </button>
+                <div class="volume-bar" id="volumeBar">
+                    <div class="volume-fill" id="volumeFill"></div>
+                    <div class="volume-dot" id="volumeDot"></div>
+                </div>
+                <span class="volume-label" id="volumeLabel">70%</span>
+            </div>
+
+            <!-- Fila de reprodução -->
+            <button class="queue-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                </svg>
+                <span>Fila</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Seção 2: Sobre o Casal (Logo abaixo) -->
+    <section class="hero-section casal-section">
+        <!-- Banner/Header -->
+        <div class="casal-banner">
+            <div class="banner-content">
+                <h2>Desde o Primeiro Olhar</h2>
+            </div>
+        </div>
+
+        <!-- Card principal -->
+        <div class="casal-card">
+            <div class="casal-names">
+                <h1>Conto cada segundo</h1>
+                <p class="casal-subtitle">Junho de 2024</p>
+            </div>
+
+            <!-- Timer -->
+            <div class="love-timer">
+                <div class="timer-grid">
+                    <div class="timer-item">
+                        <div class="timer-number" id="years">0</div>
+                        <div class="timer-label">Anos</div>
+                    </div>
+                    <div class="timer-item">
+                        <div class="timer-number" id="months">0</div>
+                        <div class="timer-label">Meses</div>
+                    </div>
+                    <div class="timer-item">
+                        <div class="timer-number" id="days">0</div>
+                        <div class="timer-label">Dias</div>
+                    </div>
+                    <div class="timer-item">
+                        <div class="timer-number" id="hours">0</div>
+                        <div class="timer-label">Horas</div>
+                    </div>
+                    <div class="timer-item">
+                        <div class="timer-number" id="minutes">0</div>
+                        <div class="timer-label">Minutos</div>
+                    </div>
+                    <div class="timer-item">
+                        <div class="timer-number" id="seconds">0</div>
+                        <div class="timer-label">Segundos</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Mensagem Especial -->
+    <section class="hero-section mensagem-section">
+        <div class="mensagem-container">
+            <div class="mensagem-label"><p style="text-align: left;">Meu Norte, Meu Mundo</p></div>
+            <div class="mensagem-texto">
+                <p>Eu olho para o mundo e vejo tantas lutas,<br>
+                tantas histórias de força e de valor,<br>
+                mas quando busco a minha maior referência,<br>
+                é em você que encontro o meu porto e meu amor.</p>
+
+                <p>Você não é apenas a mulher que eu escolhi,<br>
+                é a mulher que dá sentido ao que eu sou.<br>
+                A peça central de tudo o que eu vivi,<br>
+                e o motivo mais bonito por onde o meu dia começou.</p>
+
+                <p>É na sua força que eu busco o meu equilíbrio,<br>
+                é no seu sorriso que eu encontro a minha paz.<br>
+                De todas as mulheres que inspiram a vida,<br>
+                é você quem me ensina o que o amor é capaz.</p>
+
+                <p>Obrigado por ser meu norte e minha sorte,<br>
+                por ser a mulher mais importante do meu caminhar.<br>
+                Hoje o dia é do mundo, mas o meu coração<br>
+                é o lugar onde eu sempre vou te celebrar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4: Carrossel de Fotos -->
+    <section class="hero-section fotos-section">
+        <div class="fotos-container">
+            <h2 class="fotos-titulo">A Mulher que Mudou Tudo</h2>
+
+            <div class="carousel">
+                <button class="carousel-btn carousel-prev">❮</button>
+
+                <div class="carousel-wrapper">
+                    <div class="carousel-slide active">
+                        <img src="foto1.jpeg" alt="Foto 1" class="carousel-image">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="foto2.jpeg" alt="Foto 2" class="carousel-image">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="foto3.jpeg" alt="Foto 3" class="carousel-image">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="foto4.jpeg" alt="Foto 4" class="carousel-image">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="foto5.jpeg" alt="Foto 5" class="carousel-image">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="foto6.jpeg" alt="Foto 6" class="carousel-image">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="foto7.jpeg" alt="Foto 7" class="carousel-image">
+                    </div>
+                </div>
+
+                <button class="carousel-btn carousel-next">❯</button>
+            </div>
+
+            <!-- Indicadores -->
+            <div class="carousel-indicators">
+                <button class="indicator active" data-slide="0"></button>
+                <button class="indicator" data-slide="1"></button>
+                <button class="indicator" data-slide="2"></button>
+                <button class="indicator" data-slide="3"></button>
+                <button class="indicator" data-slide="4"></button>
+                <button class="indicator" data-slide="5"></button>
+                <button class="indicator" data-slide="6"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elemento de áudio -->
+    <audio id="audio" style="display: none;"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
